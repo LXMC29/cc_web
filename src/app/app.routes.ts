@@ -4,10 +4,12 @@ import { WeddingOneComponent } from './view/wedding/wedding-one/wedding-one.comp
 import { WeddingTwoComponent } from './view/wedding/wedding-two/wedding-two.component';
 
 export const routes: Routes = [
+  { path: '', pathMatch: 'full', component: InfoCcComponent },
   {
     path: 'details',
     children: [
-      { path: 'info-cc', component: InfoCcComponent },
+      // Link cũ: chuyển về trang chủ
+      { path: 'info-cc', redirectTo: '/', pathMatch: 'full' },
       { path: 'wedding-one', component: WeddingOneComponent },
       { path: 'wedding-two', component: WeddingTwoComponent },
     ],
