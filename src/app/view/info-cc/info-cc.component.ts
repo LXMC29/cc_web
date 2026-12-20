@@ -38,7 +38,7 @@ const UI = {
     vi: 'Lập trình viên với {years}+ năm kinh nghiệm xây dựng hệ thống backend trên .NET — thiết kế API, tối ưu cơ sở dữ liệu, xử lý message queue, tích hợp real-time — phát triển giao diện với Angular, Vue và ứng dụng AI Workflow để tăng tốc độ và chất lượng phát triển.',
     en: 'Software developer with {years}+ years of experience building backend systems on .NET — API design, database tuning, message queues and real-time integrations — crafting frontends with Angular and Vue, and using AI workflows to ship faster with higher quality.',
   },
-  available: { vi: 'Sẵn sàng cho cơ hội mới', en: 'Open to new opportunities' },
+  available: { vi: 'Sẵn sàng hợp tác', en: 'Open to collaboration' },
   ctaContact: { vi: 'Liên hệ với mình', en: 'Get in touch' },
   ctaDomain: { vi: 'Lĩnh vực đã làm', en: 'Domains I work in' },
   statYears: { vi: 'Năm kinh nghiệm', en: 'Years of experience' },
