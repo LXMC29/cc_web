@@ -223,11 +223,6 @@ export class InfoCcComponent implements OnInit, AfterViewInit, OnDestroy {
       icon: 'assets/images/Social/Facebook_Logo_(2019).png',
     },
     {
-      label: 'Instagram',
-      href: 'https://www.instagram.com/chiencone',
-      icon: 'assets/images/Social/bieu-tuong-instagram_768467-672.png',
-    },
-    {
       label: 'LinkedIn',
       href: 'https://www.linkedin.com/in/minh-chi%E1%BA%BFn-l%C3%AA-xu%C3%A2n-645418360',
       icon: 'assets/images/Social/LinkedIn_icon.svg.png',
@@ -239,7 +234,7 @@ export class InfoCcComponent implements OnInit, AfterViewInit, OnDestroy {
     },
     {
       label: 'Telegram',
-      href: 'https://t.me/',
+      href: 'https://t.me/chienco29',
       icon: 'assets/images/Social/Telegram_alternative_logo.svg.png',
     },
   ];
